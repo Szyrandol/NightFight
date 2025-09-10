@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net7.0-windows</TargetFramework>
+    <RootNamespace>NightFight_Client</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="images\Berserker.jpg" />
+    <None Remove="images\Mage.jpg" />
+    <None Remove="images\Monk.jpg" />
+    <None Remove="images\Moon.jpg" />
+    <None Remove="images\Ranger.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="images\Berserker.jpg" />
+    <Resource Include="images\Mage.jpg" />
+    <Resource Include="images\Monk.jpg" />
+    <Resource Include="images\Moon.jpg" />
+    <Resource Include="images\Ranger.jpg" />
+  </ItemGroup>
+
+</Project>
